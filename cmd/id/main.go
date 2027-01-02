@@ -25,7 +25,7 @@ func main() {
 		w.Write([]byte(`<!DOCTYPE html>
 <html>
 <head>
-    <title>ID API</title>
+    <title>Документация</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
